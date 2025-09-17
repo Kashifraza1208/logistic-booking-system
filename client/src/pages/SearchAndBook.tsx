@@ -139,7 +139,7 @@ export default function SearchAndBook() {
           </p>
         </div>
 
-        {/* Search Form Card */}
+      
         <div className="bg-white rounded-3xl shadow-2xl p-8 transform transition-transform duration-300 hover:scale-[1.01]">
           <div className="flex flex-col items-center mb-6">
             <div className="bg-gradient-to-r from-blue-500 to-purple-500 p-4 rounded-full shadow-lg">
@@ -215,7 +215,7 @@ export default function SearchAndBook() {
                 <FaCalendarAlt className="h-4 w-4 mr-2 text-blue-500" />
                 Start Date
               </label>
-              {/* Note: A proper date picker would require a library. This is a basic input */}
+          
               <input
                 type="date"
                 onChange={(e) => setStartTime(new Date(e.target.value))}
@@ -238,7 +238,7 @@ export default function SearchAndBook() {
           </form>
         </div>
 
-        {/* Search Results Section */}
+       
         {searchResults.length > 0 && (
           <div className="space-y-6">
             <h2 className="text-2xl font-bold text-gray-800 text-center">
