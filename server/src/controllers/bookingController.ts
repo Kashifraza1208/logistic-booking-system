@@ -75,7 +75,7 @@ export const getAllBookings = async (req: Request, res: Response) => {
   }
 };
 
-// 📌 Cancel booking
+
 export const cancelBooking = async (
   req: Request,
   res: Response,
